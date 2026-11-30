@@ -12,10 +12,10 @@ I build enterprise mobile apps with Flutter, mostly iPad-first. I care about cle
 - **Tools & process:** Git, Figma, TestFlight, Agile / Scrum, code reviews
 
 ### What I've built
-- **Reef DMS:** document management app for iPad & iPhone (Clean Architecture, Bloc/Cubit, go_router)
-- **National Water Company:** operations dashboard combining charts and Google Maps (GetX)
-- **Water Hazards:** field map app with filters, custom markers and speech-to-text
-- **Werth:** cross-platform app with a multi-level tree explorer built for large datasets
+- **Enterprise document management app:** iPad & iPhone (Clean Architecture, Bloc/Cubit, go_router)
+- **Water utility operations dashboard:** combining charts and Google Maps (GetX)
+- **Field incident mapping app:** filters, custom markers and speech-to-text
+- **Cross-platform data explorer app:** a multi-level tree explorer built for large datasets
 
 ### 🔒 Why most of my repos are private
 My professional work is covered by client confidentiality, so that code is kept in private repositories. I'm happy to walk through my architecture decisions and approach in an interview. Personal projects will appear here as I publish them.
