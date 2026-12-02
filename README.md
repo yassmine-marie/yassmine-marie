@@ -1,4 +1,4 @@
-## Hi, I'm Yassmine 👋
+## Hi, I'm Yassmine 
 
 **Flutter Developer | iOS & Android | PSPO I Certified** — Cairo, Egypt
 
