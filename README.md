@@ -2,7 +2,7 @@
 
 **Mobile Team Lead (Flutter) | iOS & Android | PSPO I Certified** — Cairo, Egypt
 
-I lead a Flutter team building Arabic-first, iPad-focused enterprise apps. I care about clean architecture, smooth UI and understanding *why* a feature matters, not only how to build it.
+I lead a Flutter team building iPad-focused enterprise apps. I care about clean architecture, smooth UI and understanding *why* a feature matters, not only how to build it.
 
 ### What I work with
 - **Mobile:** Flutter, Dart, iOS & Android, iPad / tablet layouts, responsive & adaptive UI, Arabic RTL
@@ -13,7 +13,7 @@ I lead a Flutter team building Arabic-first, iPad-focused enterprise apps. I car
 - **Tools & process:** Git, Figma, TestFlight, Agile / Scrum, code reviews, team leadership
 
 ### What I've built
-- **Drop Mate Suite:** Arabic-first, iPad-focused enterprise app ecosystem
+- **Drop Mate Suite:** iPad-focused enterprise app ecosystem
 - **Document Management (DMS):** multi-tenant document apps with folders, libraries and rich previews
 - **Water & Infrastructure GIS:** maps, facility trees and station details
 - **Water Risk & Dam Management:** interactive maps, scenarios and PDF reports
